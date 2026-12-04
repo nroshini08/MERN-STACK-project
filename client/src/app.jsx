@@ -4,7 +4,7 @@ import { useState, useEffect } from 'react';
 import api from './api';
 import { useCart } from './cart.jsx';
 import { useAuth } from './auth.jsx';
-import Home from './pages/Home.jsx';
+import Home from './pages/home.jsx';
 import Shop from './pages/Shop.jsx';
 import Cart from './pages/Cart.jsx';
 import Login from './pages/Login.jsx';
